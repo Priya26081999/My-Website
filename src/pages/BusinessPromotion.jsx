@@ -1,11 +1,10 @@
 import { TrendingUp, Lightbulb, Target, BarChart3, CheckCircle2 } from "lucide-react";
 
 import Business1 from "../assets/buiness.jpg";
-import BusinessPromotionImg from "../assets/BusinessPromotion.jpg"; 
+import Business2 from "../assets/BusinessPromotion.jpg"; 
 
 
 
-import Business1 from '../assets/buiness.jpg';
 
 export default function BusinessPromotion() {
   return (
@@ -15,7 +14,7 @@ export default function BusinessPromotion() {
        
         <div className="flex justify-center">
           <img
-            src={BusinessPromotionImg}
+            src={Business2}
             alt="Business Growth"
             className="rounded-4xl shadow-lg w-full md:w-[90%] object-cover border-8 border-gray-200"
           />
